@@ -14,11 +14,11 @@
 
 * Add Jrebel to Eclipse (optional)
 
-* JRebel
+ * JRebel
 
-* JRebel for Java EE
+ * JRebel for Java EE
 
-* JRebel m2eclipse
+ * JRebel m2eclipse
 
 * Create Tomcat server in Eclipse, add agilefant to the server
 
