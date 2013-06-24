@@ -30,7 +30,7 @@
 
 * Create database for Agilefant in Mysql
 
-* Start the server. Agilefant will be running at http://localhost:8080/agilefant
+* Start the server. Agilefant will be running at [http://localhost:8080/agilefant](http://localhost:8080/agilefant)
 
 ### Contributing
 
