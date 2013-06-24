@@ -21,7 +21,7 @@ In a nutshell (for longer instructions, [read this](https://github.com/Agilefant
 * Import the project to Eclipse
 * Install third party programs needed for Agilefant
 * Create database for Agilefant in Mysql
-* Start the server. Agilefant will be running at: [http://localhost:8080/agilefant](http://localhost:8080/agilefant)
+* Start the server. Agilefant will be running at [http://localhost:8080/agilefant](http://localhost:8080/agilefant)
 
 ### Contributing
 
