@@ -1,3 +1,5 @@
+### How to set up your development environment
+
 **In a nutshell (for longer instructions, [read this](https://github.com/Agilefant/agilefant/wiki/Detailed-instructions-for-installing-Agilefant-development-environment)):**
 
 * Install Java, Mysql, Apache Maven, Tomcat, and Eclipse.
@@ -29,3 +31,23 @@
 * Create database for Agilefant in Mysql
 
 * Start the server. Agilefant will be running at http://localhost:8080/agilefant
+
+### Contributing
+
+* Read the general and commit policies below
+* Create a thread to our [forum](http://agilefant.freeforums.org) explaining what you plan to implement
+* Create a GitHub repository, fork the latest release, implement your change and do a pull request
+
+#### General policy
+
+All changes and contributions to the [Agilefant repository](https://github.com/Agilefant/agilefant) are under the Agilefant license. Contributors will be credited at the [contributors](https://github.com/Agilefant/agilefant/wiki/Contributors). 
+
+By issuing a pull request or sending your changes over in any other form, you accept the [Agilefant license](https://github.com/Agilefant/agilefant/wiki/License) to apply to your changes.
+
+##### Pull request policy
+* The necessary code has been written
+* The code has been re-factored
+* The implemented story has been tested ad-hoc
+* Unit tests have been written and all tests are passing
+* The commit contents are compatible with the Agilefant license
+
