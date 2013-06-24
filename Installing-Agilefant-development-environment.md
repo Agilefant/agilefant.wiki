@@ -1,8 +1,8 @@
 Below are example commands on installing these programs for Ubuntu. In this example we will install some of the programs and agilefant to a folder called "projects".
 
-## Install Java, Mysql, Apache Maven, Tomcat and Eclipse
+### Install Java, Mysql, Apache Maven, Tomcat and Eclipse
 
-### Java
+####Java
 sudo apt-get install python-software-properties
 
 sudo add-apt-repository ppa:webupd8team/java
@@ -11,33 +11,33 @@ sudo apt-get update
 
 sudo apt-get install oracle-java7-installer
 
-### Mysql
+#### Mysql
 sudo apt-get install mysql-server
 
-### Apache Maven
+#### Apache Maven
 Download latest version from http://maven.apache.org/download.cgi (e.g. http://www.nic.funet.fi/pub/mirrors/apache.org/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.tar.gz )
 
 Extract the package under projects folder
 
-Create symbolic link from /home/<USERNAME>/bin/ to projects/apache-maven-<VERSIONNUMBER>/bin/mvn so that you can run mvn anywhere:
+Create symbolic link from /home/\<USERNAME>/bin/ to projects/apache-maven-\<VERSIONNUMBER>/bin/mvn so that you can run mvn anywhere:
 
-mkdir /home/<USERNAME>/bin
+mkdir /home/\<USERNAME>/bin
 
-cd /home/<USERNAME>/bin
+cd /home/\<USERNAME>/bin
 
-ln \-s <PATHTOPROJECTS>/projects/apache-maven-<VERSIONNUMBER>/bin/mvn
+ln \-s \<PATHTOPROJECTS>/projects/apache-maven-\<VERSIONNUMBER>/bin/mvn
 
-### Eclipse
+#### Eclipse
 Download and install latest version of "Eclipse IDE for Java EE developers" from http://www.eclipse.org/downloads/
 
-## Set Eclipse to use the previously installed version of Java
+### Set Eclipse to use the previously installed version of Java
 If you have multiple versions of Java installed, set the Eclipse to use the version installed earlier in these instructions.
 
 Window >> Preferences >> Java >> Installed JREs
 
 Add the path to the Java version you installed (e.g. /usr/lib/jvm/java-7-oracle (java-7-oracle) )
 
-### Tomcat
+#### Tomcat
 Download latest version from http://tomcat.apache.org/download-70.cgi (e.g. http://www.nic.funet.fi/pub/mirrors/apache.org/tomcat/tomcat-7/v7.0.39/bin/apache-tomcat-7.0.39.tar.gz )
 
 Extract the package under projects folder
@@ -56,16 +56,16 @@ Click "Next"
 
 Click "Browse..."
 
-Select the folder where you installed Tomcat (e.g. <PATHTOPROJECTS>/projects/apache-tomcat-7.0.39)
+Select the folder where you installed Tomcat (e.g. \<PATHTOPROJECTS>/projects/apache-tomcat-7.0.39)
 
 Click "Finish"
 
-## Maven Integration
+### Maven Integration
 
-### Add Maven Integration to Eclipse
+#### Add Maven Integration to Eclipse
 Help >> Install new software
 
-Work with: <ECLIPSENAME> - http://download.eclipse.org/releases/<ECLIPSENAME> (e.g. Juno - http://download.eclipse.org/releases/juno)
+Work with: \<ECLIPSENAME> - http://download.eclipse.org/releases/<ECLIPSENAME> (e.g. Juno - http://download.eclipse.org/releases/juno)
 
 Under "Collaboration", select the following two:
 
@@ -75,7 +75,7 @@ m2e - slf4j over logback logging
 
 Click next, click next again, agree to terms, click finish.
 
-### Add Maven Integration to WTP
+#### Add Maven Integration to WTP
 Help >> Install new software
 
 Click "Add..." to add a new repository. Set location: http://download.eclipse.org/m2e-wtp/releases/
@@ -88,14 +88,14 @@ Click next, click next again, agree to terms, click finish.
 
 Window >> Preferences >> Maven >> User Interface >> Open XML page in the POM editor by default
 
-## Clone agilefant from github
+### Clone Agilefant from github
 sudo apt-get install git
 
 Go to your projects folder
 
 git clone https://github.com/Agilefant/agilefant
 
-## Import the project to Eclipse
+### Import the project to Eclipse
 From Eclipse menu: File >> Import
 
 Maven >> Existing Maven Projects
@@ -106,8 +106,8 @@ Deselect distribution/pom.xml (leave /pom.xml and webapp/pom.xml selected)
 
 Click finish
 
-## Install third party programs needed for Agilefant
-In terminal, go to your projects folder in (e.g. cd <PATHTOPROJECTS>/projects)
+### Install third party programs needed for Agilefant
+In terminal, go to your projects folder in (e.g. cd \<PATHTOPROJECTS>/projects)
 
 cd agilefant/third-party
 
@@ -119,7 +119,7 @@ mvn clean package
 
 mvn -Dmaven.test.skip=true package
 
-## Create database for Agilefant in Mysql
+### Create database for Agilefant in Mysql
 In terminal, run:
 
 mysql -u root -p
@@ -134,11 +134,11 @@ Optional: import example data (if you skip this phase, the database will be init
 
 USE agilefant;
 
-source <PATH_TO_FILE>/exampledb.sql;
+source \<PATH_TO_FILE>/exampledb.sql;
 
 (you can get the latest version of the exampledb also from sourceforge: [http://sourceforge.net/projects/agilefant/files/Agilefant3/exampledb.sql/download|http://sourceforge.net/projects/agilefant/files/Agilefant3/exampledb.sql/download]
 
-## Add Jrebel to Eclipse (optional)
+### Add Jrebel to Eclipse (optional)
 Help >> Install new software
 
 Click "Add..." to add a new repository. Set location: http://zeroturnaround.com/update-site
@@ -156,20 +156,20 @@ Right-click agilefant project-folder
 
 Jrebel >> Add Jrebel nature
 
-## Create Tomcat server in Eclipse
+### Create Tomcat server in Eclipse
 Window >> Show view >> Other >> Server >> Servers >> Tomcat
 
 Click "new server wizard"
 
 Under "Apache" select "Tomcat v7.0 Server"
 
-Click Next.
+Click Next
 
 Select "agilefant" on the left side, and click "Add >"
 
 Click Finish
 
-## Change server settings
+### Change server settings
 Double click on the "Tomcat v7.0 Server at localhost" to get the Overview page.
 
 Timeouts >> Start in seconds: 120
@@ -180,21 +180,21 @@ Publishing >> Never publish automatically
 
 Save changes by pressing Ctrl+s
 
-## Starting the server
+### Starting the server
 Right click on the "Tomcat v7.0 Server at localhost"
 
 Click start
 
 When server is started, agilefant will be running at [http://localhost:8080/agilefant](http://localhost:8080/agilefant)
 
-## Publishing your version to git
-./set-version.sh <VERSION> (e.g. ./set-version.sh 3.1.0-SNAPSHOT )
+### Publishing your version to git
+./set-version.sh \<VERSION> (e.g. ./set-version.sh 3.1.0-SNAPSHOT )
 
 git add .
 
-git commit -m "Updated version to <VERSION>"
+git commit -m "Updated version to \<VERSION>"
 
-## Building war file
+### Building war file
 You can build a war file in terminal. Go to projects folders and run:
 
 build-release.sh
