@@ -1,4 +1,4 @@
-Agilefant is lot more than software - it's a lifestyle! Many [love Agilefant|Testimonials] and many have [contributed|Contributors] to it. Do you want to join the group?
+Agilefant is lot more than software - it's a lifestyle! Many [love Agilefant|Testimonials] and many have [contributed](https://github.com/Agilefant/agilefant/wiki/Contributors) to it. Do you want to join the group?
 
 ### License
 
