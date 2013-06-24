@@ -2,26 +2,26 @@ Agilefant is lot more than software - it's a lifestyle! Many [love Agilefant](ht
 
 ### License
 
-Agilefant is developed under a MIT-compatible [open source license|License].
+Agilefant is developed under a MIT-compatible [open source license](https://github.com/Agilefant/agilefant/wiki/License).
 
 #### How to set up your development environment
 
 In a nutshell (for longer instructions, [read this](https://github.com/Agilefant/agilefant/wiki/Installing-Agilefant-development-environment)):
 * Install Java, Mysql, Apache Maven, Tomcat, and Eclipse.
 * Add Maven Integration to Eclipse:
-** m2e - Maven Integration for Eclipse
-** m2e - slf4j over logback logging
-** m2e-wtp - Maven Integration for WTP (Incubation)
+<dt> m2e - Maven Integration for Eclipse </dt>
+<dt> m2e - slf4j over logback logging </dt>
+<dt> m2e-wtp - Maven Integration for WTP (Incubation) </dt>
 * Add Jrebel to Eclipse (optional)
-** JRebel
-** JRebel for Java EE
-** JRebel m2eclipse
+<dt> JRebel </dt>
+<dt> JRebel for Java EE </dt>
+<dt> JRebel m2eclipse </dt>
 * Create Tomcat server in Eclipse, add agilefant to the server
 * Clone agilefant from https://github.com/Agilefant/agilefant
 * Import the project to Eclipse
 * Install third party programs needed for Agilefant
 * Create database for Agilefant in Mysql
-* Start the server. Agilefant will be running at: http://localhost:8080/agilefant
+* Start the server. Agilefant will be running at: [http://localhost:8080/agilefant](http://localhost:8080/agilefant)
 
 ### Contributing
 
