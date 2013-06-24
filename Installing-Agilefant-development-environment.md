@@ -1,202 +1,31 @@
-Below are example commands on installing these programs for Ubuntu. In this example we will install some of the programs and agilefant to a folder called "projects".
+**In a nutshell (for longer instructions, [read this](https://github.com/Agilefant/agilefant/wiki/Installing-Agilefant-development-environment)):**
 
-### Install Java, Mysql, Apache Maven, Tomcat and Eclipse
+* Install Java, Mysql, Apache Maven, Tomcat, and Eclipse.
 
-####Java
-sudo apt-get install python-software-properties
+* Add Maven Integration to Eclipse:
 
-sudo add-apt-repository ppa:webupd8team/java
+ * m2e - Maven Integration for Eclipse
 
-sudo apt-get update
+ * m2e - slf4j over logback logging
 
-sudo apt-get install oracle-java7-installer
+ * m2e-wtp - Maven Integration for WTP (Incubation)
 
-#### Mysql
-sudo apt-get install mysql-server
+* Add Jrebel to Eclipse (optional)
 
-#### Apache Maven
-Download latest version from http://maven.apache.org/download.cgi (e.g. http://www.nic.funet.fi/pub/mirrors/apache.org/maven/maven-3/3.0.5/binaries/apache-maven-3.0.5-bin.tar.gz )
-
-Extract the package under projects folder
-
-Create symbolic link from /home/\<USERNAME>/bin/ to projects/apache-maven-\<VERSIONNUMBER>/bin/mvn so that you can run mvn anywhere:
-
-mkdir /home/\<USERNAME>/bin
-
-cd /home/\<USERNAME>/bin
-
-ln \-s \<PATHTOPROJECTS>/projects/apache-maven-\<VERSIONNUMBER>/bin/mvn
-
-#### Eclipse
-Download and install latest version of "Eclipse IDE for Java EE developers" from http://www.eclipse.org/downloads/
-
-### Set Eclipse to use the previously installed version of Java
-If you have multiple versions of Java installed, set the Eclipse to use the version installed earlier in these instructions.
-
-Window >> Preferences >> Java >> Installed JREs
-
-Add the path to the Java version you installed (e.g. /usr/lib/jvm/java-7-oracle (java-7-oracle) )
-
-#### Tomcat
-Download latest version from http://tomcat.apache.org/download-70.cgi (e.g. http://www.nic.funet.fi/pub/mirrors/apache.org/tomcat/tomcat-7/v7.0.39/bin/apache-tomcat-7.0.39.tar.gz )
-
-Extract the package under projects folder
-
-In Eclipse:
-
-Windows >> Preferences
-
-Server >> Runtime Environment
-
-Click "Add..."
-
-Under "Apache" select "Tomcat v7.0"
-
-Click "Next"
-
-Click "Browse..."
-
-Select the folder where you installed Tomcat (e.g. \<PATHTOPROJECTS>/projects/apache-tomcat-7.0.39)
-
-Click "Finish"
-
-### Maven Integration
-
-#### Add Maven Integration to Eclipse
-Help >> Install new software
-
-Work with: \<ECLIPSENAME> - http://download.eclipse.org/releases/<ECLIPSENAME> (e.g. Juno - http://download.eclipse.org/releases/juno)
-
-Under "Collaboration", select the following two:
-
-m2e - Maven Integration for Eclipse
-
-m2e - slf4j over logback logging
-
-Click next, click next again, agree to terms, click finish.
-
-#### Add Maven Integration to WTP
-Help >> Install new software
-
-Click "Add..." to add a new repository. Set location: http://download.eclipse.org/m2e-wtp/releases/
-
-Under "Maven Integration for WTP (Incubation)" select:
-
-m2e-wtp - Maven Integration for WTP (Incubation)
-
-Click next, click next again, agree to terms, click finish.
-
-Window >> Preferences >> Maven >> User Interface >> Open XML page in the POM editor by default
-
-### Clone Agilefant from github
-sudo apt-get install git
-
-Go to your projects folder
-
-git clone https://github.com/Agilefant/agilefant
-
-### Import the project to Eclipse
-From Eclipse menu: File >> Import
-
-Maven >> Existing Maven Projects
-
-Browse to the agilefant-folder taken from github
-
-Deselect distribution/pom.xml (leave /pom.xml and webapp/pom.xml selected)
-
-Click finish
-
-### Install third party programs needed for Agilefant
-In terminal, go to your projects folder in (e.g. cd \<PATHTOPROJECTS>/projects)
-
-cd agilefant/third-party
-
-./install.sh
-
-cd ..
-
-mvn clean package
-
-mvn -Dmaven.test.skip=true package
-
-### Create database for Agilefant in Mysql
-In terminal, run:
-
-mysql -u root -p
-
-(enter the root password you used when installing mysql)
-
-CREATE DATABASE agilefant;
-
-GRANT ALL ON agilefant.* to agilefant@localhost IDENTIFIED BY 'agilefant';
-
-Optional: import example data (if you skip this phase, the database will be initialized first time running Agilefant)
-
-USE agilefant;
-
-source \<PATH_TO_FILE>/exampledb.sql;
-
-(you can get the latest version of the exampledb also from sourceforge: [http://sourceforge.net/projects/agilefant/files/Agilefant3/exampledb.sql/download|http://sourceforge.net/projects/agilefant/files/Agilefant3/exampledb.sql/download]
-
-### Add Jrebel to Eclipse (optional)
-Help >> Install new software
-
-Click "Add..." to add a new repository. Set location: http://zeroturnaround.com/update-site
-
-Under "Jrebel for Eclipse" select the following three:
 * JRebel
+
 * JRebel for Java EE
+
 * JRebel m2eclipse
 
-Click next, click next again, agree to terms, click finish.
+* Create Tomcat server in Eclipse, add agilefant to the server
 
-Restart Eclipse, Jrebel should automatically open "Jrebel Config Center" page for you. You can then choose either to evaluate, purchase, or get free Jrebel license.
+* Clone agilefant from https://github.com/Agilefant/agilefant
 
-Right-click agilefant project-folder
+* Import the project to Eclipse
 
-Jrebel >> Add Jrebel nature
+* Install third party programs needed for Agilefant
 
-### Create Tomcat server in Eclipse
-Window >> Show view >> Other >> Server >> Servers >> Tomcat
+* Create database for Agilefant in Mysql
 
-Click "new server wizard"
-
-Under "Apache" select "Tomcat v7.0 Server"
-
-Click Next
-
-Select "agilefant" on the left side, and click "Add >"
-
-Click Finish
-
-### Change server settings
-Double click on the "Tomcat v7.0 Server at localhost" to get the Overview page.
-
-Timeouts >> Start in seconds: 120
-
-Jrebel Integration >> Enable Jrebel Agent
-
-Publishing >> Never publish automatically
-
-Save changes by pressing Ctrl+s
-
-### Starting the server
-Right click on the "Tomcat v7.0 Server at localhost"
-
-Click start
-
-When server is started, agilefant will be running at [http://localhost:8080/agilefant](http://localhost:8080/agilefant)
-
-### Publishing your version to git
-./set-version.sh \<VERSION> (e.g. ./set-version.sh 3.1.0-SNAPSHOT )
-
-git add .
-
-git commit -m "Updated version to \<VERSION>"
-
-### Building war file
-You can build a war file in terminal. Go to projects folders and run:
-
-build-release.sh
-
-Note: if you are running Eclipse with Jrebel, it is recommended to stop the Tomcat server running in Eclipse. If the server is running while you run the build-release, then at the same time Jrebel will update the changed files, and this will slow down your system.
+* Start the server. Agilefant will be running at http://localhost:8080/agilefant
