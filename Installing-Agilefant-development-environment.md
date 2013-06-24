@@ -1,5 +1,3 @@
-## Installing Agilefant development environment
-
 Below are example commands on installing these programs for Ubuntu. In this example we will install some of the programs and agilefant to a folder called "projects".
 
 ### Install Java, Mysql, Apache Maven, Tomcat and Eclipse
