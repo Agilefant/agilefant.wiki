@@ -1,5 +1,9 @@
 [License](https://github.com/Agilefant/agilefant/wiki/License)
+
 [Installation guide](https://github.com/Agilefant/agilefant/wiki/Agilefant-installation-guide)
-[Development guide](https://github.com/Agilefant/agilefant/wiki/Installing-Agilefant-development-environment)
+
 [Support](https://github.com/Agilefant/agilefant/wiki/Support)
+
+[Development guide](https://github.com/Agilefant/agilefant/wiki/Installing-Agilefant-development-environment)
+
 [Contributors](https://github.com/Agilefant/agilefant/wiki/Contributors)
