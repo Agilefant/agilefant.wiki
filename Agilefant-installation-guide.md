@@ -32,14 +32,14 @@ The username and password used to access your mysql database. These are created 
 
 Used only in the optional Apache phase. The path to Apache's settings. For example: /etc/apache2 on Ubuntu or C:\Program Files\Apache Software Foundation\Apache2.2\conf on Windows
 
-### 0. Install the needed software
+### 1. Install the needed software
 - Install Java runtime environment (JRE, Oracle Java 7 recommended) and set environment variables
 - Install Tomcat (Tomcat 7 recommended)
 - Install MySQL
 - Download Agilefant release .zip from https://sourceforge.net/projects/agilefant/files/latest/download
 - Unpack the Agilefant release .zip and rename agilefant.war as [Agilefant instance name].war
 
-### 1. Create the database for the Agilefant instance in MySQL
+### 2. Create the database for the Agilefant instance in MySQL
 - Generate & record a [strong unique password] to use for the organization's database
 - Run the following commands in console:
     mysql -u [mysql username] -p
@@ -48,7 +48,7 @@ Used only in the optional Apache phase. The path to Apache's settings. For examp
     grant all on [Agilefant instance name].* to [Agilefant instance name]@localhost identified by '[strong unique password]';
     exit;
 
-### 2. Configure Agilefant to connect to the created database and deploy the war in Tomcat Manager
+### 3. Configure Agilefant to connect to the created database and deploy the war in Tomcat Manager
 - Edit /WEB-INF/agilefant.conf in the [Agilefant instance name].war package
     change username, password and url based on the agilefant name and password created previously:
       username = "[Agilefant instance name]"
@@ -61,7 +61,7 @@ Used only in the optional Apache phase. The path to Apache's settings. For examp
 - Test that the 'Fant works at address localhost:8080/[Agilefant instance name] by logging in with admin:secret (Default Tomcat Connector port should be 8080 on Ubuntu. You can see it from [Tomcat path]/conf/server.xml)
 - If yes, you're set!
 
-### 3. Optional phase: Configure Apache to allow access to the new Agilefant instance from outside localhost and restart
+### 4. Optional phase: Configure Apache to allow access to the new Agilefant instance from outside localhost and restart
 - Install Apache
 - Open [Apache path]/httpd.conf in a text editor, and add the text below to the end of the file:
 
@@ -91,7 +91,7 @@ This installation guide is for Agilefant 3.1.1+ (which will not work on Tomcat 6
 This guide is an extension to Jarno's original installation guide. It that adds some additional steps required to get Agilefant running properly with Tomcat 7 on Ubuntu 12.04 LTS.
 
 Here's my recommended list of environment changes
-### (1) Use Oracle's JDK instead of OpenJDK
+### 1. Use Oracle's JDK instead of OpenJDK
 Why: Getting chart drawing to function with OpenJDK is near impossible. The easiest solution is to use Oracle's JDK instead.
 
 Solution: we'll install the Oracle JDK for Ubuntu from the webupd8 PPA
@@ -113,7 +113,7 @@ Steps:
 -- Add the following line: JAVA_HOME=<Oracle JDK path>
 The default path should be /usr/lib/jvm/java-7-oracle
 
-### (2) Install fonts
+### 2. Install fonts
 Why: Agilefant's chart rendering requires fonts. Unfortunately, the Ubuntu installation may not necessarily have installed any fonts.
 
 Solution: install some fonts
@@ -124,7 +124,7 @@ Steps:
 - Install the Microsoft TrueType core fonts
 -- sudo apt-get install ttf-mscorefonts-installer
 
-### (3) Increase Tomcat's memory allocation and aggressive reclaim memory space
+### 3. Increase Tomcat's memory allocation and aggressive reclaim memory space
 Why: Tomcat 7 and Agilefant is fairly resource heavy. We'll need all the space we can get.
 
 Solution: we'll apply the following JVM options to address these problems:
