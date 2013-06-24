@@ -2,4 +2,4 @@
 
 Database connection settings are from 3.1.1 onwards configured in agilefant.properties; see the [installation guide](https://github.com/Agilefant/agilefant/wiki/Installation-guide-generic) for details. If you're having trouble, check out if there's something in [ubuntu installation guide](https://github.com/Agilefant/agilefant/wiki/Installation-guide-Ubuntu) (based on [ckhoo's addendum to the install guide (on Ubuntu)](http://agilefant.freeforums.org/how-to-install-agilefant-t194.html#p1692)) that helps\!
 
-Check out the [system and browser requirements|System requirements]\!
+Check out the [system and browser requirements](https://github.com/Agilefant/agilefant/wiki/System-requirements)\!
