@@ -1,4 +1,4 @@
-**IMPORTANT\!** Those upgrading from versions previous to 3.1.1 must install 3.1.1 first, start it once, and only after that upgrade to more recent versions. **Otherwise, database schema migration will fail**. Check the [upgrading instructions](http://www.agilefant.org/wiki/display/AEF/Upgrade+instructions) for details.
+**IMPORTANT\!** Those upgrading from versions previous to 3.1.1 must install 3.1.1 first, start it once, and only after that upgrade to more recent versions. **Otherwise, database schema migration will fail**. Check the [upgrading instructions](https://github.com/Agilefant/agilefant/wiki/Upgrading-Agilefant) for details.
 
 Database connection settings are from 3.1.1 onwards configured in agilefant.properties; see the [installation guide](https://github.com/Agilefant/agilefant/wiki/Installation-guide-generic) for details. If you're having trouble, check out if there's something in [ubuntu installation guide](https://github.com/Agilefant/agilefant/wiki/Installation-guide-Ubuntu) (based on [ckhoo's addendum to the install guide (on Ubuntu)](http://agilefant.freeforums.org/how-to-install-agilefant-t194.html#p1692)) that helps\!
 
