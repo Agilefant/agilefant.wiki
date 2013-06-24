@@ -6,7 +6,7 @@ Agilefant is developed under a MIT-compatible [open source license|License].
 
 #### How to set up your development environment
 
-In a nutshell (for longer instructions, [read this](http://www.agilefant.org/wiki/display/AEF/DevEnvironment)):
+In a nutshell (for longer instructions, [read this](https://github.com/Agilefant/agilefant/wiki/Installing-Agilefant-development-environment)):
 * Install Java, Mysql, Apache Maven, Tomcat, and Eclipse.
 * Add Maven Integration to Eclipse:
 ** m2e - Maven Integration for Eclipse
@@ -31,9 +31,9 @@ In a nutshell (for longer instructions, [read this](http://www.agilefant.org/wik
 
 #### General policy
 
-All changes and contributions to the [Agilefant repository](https://github.com/Agilefant/agilefant) are under the Agilefant license. Contributors will be credited at the [contributors](http://www.agilefant.org/wiki/display/AEF/Contributors page). 
+All changes and contributions to the [Agilefant repository](https://github.com/Agilefant/agilefant) are under the Agilefant license. Contributors will be credited at the [contributors](https://github.com/Agilefant/agilefant/wiki/Contributors). 
 
-By issuing a pull request or sending your changes over in any other form, you accept the [Agilefant license|License] to apply to your changes.
+By issuing a pull request or sending your changes over in any other form, you accept the [Agilefant license](https://github.com/Agilefant/agilefant/wiki/License) to apply to your changes.
 
 ##### Pull request policy
 * The necessary code has been written
