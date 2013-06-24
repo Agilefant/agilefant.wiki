@@ -2,4 +2,4 @@
 
 The best way to get help for self-hosting users is to write to our [forums](http://agilefant.freeforums.org/). The forum has dedicated areas for [News & announcements](http://agilefant.freeforums.org/news-and-announcements-f7.html), the [User guide](http://agilefant.freeforums.org/user-guide-f4.html), [Bugs & known issues](http://agilefant.freeforums.org/bugs-known-issues-f9.html), [Roadmap & upcoming features](http://agilefant.freeforums.org/roadmap-upcoming-features-f8.html), [Feature ideas & requests](http://agilefant.freeforums.org/feature-ideas-requests-f3.html) and [Tech & development support](http://agilefant.freeforums.org/tech-development-support-f5.html). These are checked on a daily basis.
 
-Keeping the questions, answers and discussion on the forums benefits the entire community!
+Please do not send us email - keeping the questions, answers and discussion on the forums benefits the entire community!
