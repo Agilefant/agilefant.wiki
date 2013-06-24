@@ -131,19 +131,20 @@ Solution: we'll apply the following JVM options to address these problems:
 
 (a) Enable chart rendering functions on GUI-less Ubuntu installation:
 -Djava.awt.headless=true
+
 (b) Increase Tomcat's heap space
 -Xms256m -Xmx1024m
+
 (c) Increase Tomcat's Perm Space so that the charts rendering have enough memory
 -XX:PermSize=256m -XX:MaxPermSize=512m
 
 Steps:
-- Edit /etc/default/tomcat7
-- Add/modify the JAVA_OPTS setting and apply the following options:
--Djava.awt.headless=true -Xms256m -Xmx1024m -XX:PermSize=256m
--XX:MaxPermSize=512m
 
-
-Restart Tomcat.
+* Edit /etc/default/tomcat7
+* Add/modify the JAVA_OPTS setting and apply the following options:
+ * -Djava.awt.headless=true -Xms256m -Xmx1024m -XX:PermSize=256m
+ * -XX:MaxPermSize=512m
+* Restart Tomcat.
 
 If the changes are successful, Tomcat's server status should report that:
 - Tomcat's JVM version number should match the java binary version number
