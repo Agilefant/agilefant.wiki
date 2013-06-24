@@ -1,4 +1,4 @@
-**In a nutshell (for longer instructions, [read this](https://github.com/Agilefant/agilefant/wiki/Installing-Agilefant-development-environment)):**
+**In a nutshell (for longer instructions, [read this](https://github.com/Agilefant/agilefant/wiki/Detailed-instructions-for-installing-Agilefant-development-environment)):**
 
 * Install Java, Mysql, Apache Maven, Tomcat, and Eclipse.
 
