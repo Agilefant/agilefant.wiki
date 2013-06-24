@@ -2,7 +2,7 @@
 
 [Development guide](https://github.com/Agilefant/agilefant/wiki/Installing-Agilefant-development-environment)
 
-Agilefant is developed under a MIT-compatible [open source license](https://github.com/Agilefant/agilefant/wiki/License).
+[License](https://github.com/Agilefant/agilefant/wiki/License).
 
 [Support](https://github.com/Agilefant/agilefant/wiki/Support)
 
