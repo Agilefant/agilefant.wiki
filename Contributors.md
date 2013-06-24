@@ -73,3 +73,4 @@ Agilefant developers are listed in order of appearance
 * Juraj Martinka / GoodData
 * Ville Seppä
 * Javier Bazzocco
+* Santeri Korri
