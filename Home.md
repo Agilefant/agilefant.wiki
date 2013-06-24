@@ -4,6 +4,6 @@
 
 [Support](https://github.com/Agilefant/agilefant/wiki/Support)
 
-[Development guide](https://github.com/Agilefant/agilefant/wiki/Installing-Agilefant-development-environment)
+[Development guide and contributing policy](https://github.com/Agilefant/agilefant/wiki/Installing-Agilefant-development-environment)
 
 [Contributors](https://github.com/Agilefant/agilefant/wiki/Contributors)
