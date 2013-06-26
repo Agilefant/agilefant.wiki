@@ -4,7 +4,7 @@ Those using versions pre-3.1.1 MUST upgrade first to 3.1.1, manually run the upg
 
 ### 1. Back up your database and previous Agilefant installation
 
-To make sure you can revert to the previous version Agilefant, and for the safety of your data, please take back-ups of your current installation.
+To make sure you can revert to the previous version Agilefant, and for the safety of your data, please take backups of your current installation.
 
 First of all, take a backup of your Agilefant database by using the mysqldump command. E.g. the following row in your shell would do it. This makes it possible for you to revert to this database should the upgrade go wrong.
 
