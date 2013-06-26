@@ -8,7 +8,7 @@ Check out the [system and browser requirements](https://github.com/Agilefant/agi
 
 Below are the instructions on how to install Agilefant. If you need more details you can check out the [Ubuntu installation guide](https://github.com/Agilefant/agilefant/wiki/Agilefant-installation-guide#installation-guide-for-ubuntu).
 
-Phases 0-2 are mandatory. Phase 3 is optional for users who want to use Apache as part of their installation.
+Phases 1-3 are mandatory. Phase 4 is optional for users who want to use Apache as part of their installation.
 
 In the instructions the following references are used:
 
