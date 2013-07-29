@@ -34,7 +34,7 @@ Used only in the optional Apache phase. The path to Apache's settings. For examp
 
 ### 1. Install the needed software
 - Install Java runtime environment (JRE, Oracle Java 7 recommended) and set environment variables
-- Install Tomcat (Tomcat 7 recommended)
+- Install Tomcat (Must be at least version 7)
 - Install MySQL
 - Download Agilefant release .zip from https://sourceforge.net/projects/agilefant/files/latest/download
 - Unpack the Agilefant release .zip and rename agilefant.war as [Agilefant instance name].war
