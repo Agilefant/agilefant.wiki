@@ -43,7 +43,7 @@ Used only in the optional Apache phase. The path to Apache's settings. For examp
 - Generate & record a [strong unique password] to use for the organization's database
 - Run the following commands in console:
     - mysql -u [mysql username] -p
-    - (enter [mysql password] when asked)
+     - input [mysql password] when asked
     - create database [Agilefant instance name];
     - grant all on [Agilefant instance name].* to [Agilefant instance name]@localhost identified by '[strong unique password]';
     - exit;
