@@ -98,7 +98,7 @@ Solution: we'll install the Oracle JDK for Ubuntu from the webupd8 PPA
 
 Steps:
 - Install add-apt-repository
--- Execute sudo apt-get install python-software-properties
+ - Execute sudo apt-get install python-software-properties
 - Add the webup8 PPA package list
 -- Execute sudo add-apt-repository ppa:webupd8team/java
 -- Execute sudo apt-get update
