@@ -42,11 +42,11 @@ Used only in the optional Apache phase. The path to Apache's settings. For examp
 ### 2. Create the database for the Agilefant instance in MySQL
 - Generate & record a [strong unique password] to use for the organization's database
 - Run the following commands in console:
-    mysql -u [mysql username] -p
-    (enter [mysql password] when asked)
-    create database [Agilefant instance name];
-    grant all on [Agilefant instance name].* to [Agilefant instance name]@localhost identified by '[strong unique password]';
-    exit;
+    - mysql -u [mysql username] -p
+    - (enter [mysql password] when asked)
+    - create database [Agilefant instance name];
+    - grant all on [Agilefant instance name].* to [Agilefant instance name]@localhost identified by '[strong unique password]';
+    - exit;
 
 ### 3. Configure Agilefant to connect to the created database and deploy the war in Tomcat Manager
 - Edit /WEB-INF/agilefant.conf in the [Agilefant instance name].war package
