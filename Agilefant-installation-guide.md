@@ -50,10 +50,10 @@ Used only in the optional Apache phase. The path to Apache's settings. For examp
 
 ### 3. Configure Agilefant to connect to the created database and deploy the war in Tomcat Manager
 - Edit /WEB-INF/agilefant.conf in the [Agilefant instance name].war package
-    change username, password and url based on the agilefant name and password created previously:
-      username = "[Agilefant instance name]"
-      password = "[strong unique password]"
-      url = "jdbc:mysql://localhost/[Agilefant instance name]?relaxAutoCommit=true&;autoReconnect=true&;useUnicode=true&;characterEncoding=utf-8&;autoReconnectForPools=true"
+    - change username, password and url based on the agilefant name and password created previously:
+      - username = "[Agilefant instance name]"
+      - password = "[strong unique password]"
+      - url = "jdbc:mysql://localhost/[Agilefant instance name]?relaxAutoCommit=true&;autoReconnect=true&;useUnicode=true&;characterEncoding=utf-8&;autoReconnectForPools=true"
 - Deploy [Agilefant instance name].war by either copying it to [Tomcat path]/webapps/ or use
   Tomcat Manager
 - You can test that the Agilefant has been set up correctly by clicking on it from Tomcat Manager 
