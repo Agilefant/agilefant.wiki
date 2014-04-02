@@ -100,18 +100,18 @@ Steps:
 - Install add-apt-repository
  - Execute sudo apt-get install python-software-properties
 - Add the webup8 PPA package list
--- Execute sudo add-apt-repository ppa:webupd8team/java
--- Execute sudo apt-get update
+ - Execute sudo add-apt-repository ppa:webupd8team/java
+ - Execute sudo apt-get update
 - Install the Oracle Java 7 JDK
--- Execute sudo apt-get install oracle-java7-installer
+ - Execute sudo apt-get install oracle-java7-installer
 - Check that the default java version is 1.7
--- Execute java -version
+ - Execute java -version
 - If the default JDK library is not Oracle Java 7, then update the machine to default to Oracle's Java JDK (correct path to JDK can be found by executing sudo update-java-alternatives -l)
--- Execute sudo update-java-alternatives -s /usr/lib/jvm/java-7-oracle
+ - Execute sudo update-java-alternatives -s /usr/lib/jvm/java-7-oracle
 - Force Tomcat 7 to use the Oracle JDK (The Tomcat 7 prefers OpenJDK over Oracle JDK even if the Oracle JDK is the default java environment)
--- Edit /etc/default/tomcat7
--- Add the following line: JAVA_HOME=<Oracle JDK path>
-The default path should be /usr/lib/jvm/java-7-oracle
+ - Edit /etc/default/tomcat7
+ - Add the following line: JAVA_HOME=<Oracle JDK path>
+ - The default path should be /usr/lib/jvm/java-7-oracle
 
 ### 2. Install fonts
 Why: Agilefant's chart rendering requires fonts. Unfortunately, the Ubuntu installation may not necessarily have installed any fonts.
