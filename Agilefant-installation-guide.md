@@ -1,12 +1,13 @@
 If you're trying out Agilefant for the first time, **we recommend [you get an account from the Cloud](http://agilefant.com/free-trial/)** - it takes about five seconds, and is **completely free** for up to two users. Then, when you've found out for yourself that it indeed is the best open source backlog tool around and want install it, you get back to these instructions.
 
+
+## Generic installation guide
+
 **IMPORTANT\!** Those upgrading from versions previous to 3.1.1 must install 3.1.1 first, start it once, and only after that upgrade to more recent versions. **Otherwise, database schema migration will fail**. Check the [upgrading instructions](https://github.com/Agilefant/agilefant/wiki/Upgrading-Agilefant) for details.
 
 Database connection settings are from 3.1.1 onwards configured in agilefant.properties; see the [installation guide](https://github.com/Agilefant/agilefant/wiki/Agilefant-installation-guide#generic-installation-guide) for details. If you're having trouble, check out if there's something in [Ubuntu installation guide](https://github.com/Agilefant/agilefant/wiki/Agilefant-installation-guide#installation-guide-for-ubuntu) (based on [ckhoo's addendum to the install guide (on Ubuntu)](http://agilefant.freeforums.org/how-to-install-agilefant-t194.html#p1692)) that helps\!
 
 Check out the [system and browser requirements](https://github.com/Agilefant/agilefant/wiki/System-requirements)\!
-
-## Generic installation guide
 
 Below are the instructions on how to install Agilefant. If you need more details you can check out the [Ubuntu installation guide](https://github.com/Agilefant/agilefant/wiki/Agilefant-installation-guide#installation-guide-for-ubuntu).
 
