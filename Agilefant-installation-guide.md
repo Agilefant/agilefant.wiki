@@ -1,4 +1,6 @@
-If you're trying out Agilefant for the first time, **we recommend [you get an account from the Cloud](http://agilefant.com/free-trial/)** - it takes about five seconds, and is **completely free** for up to two users. Then, when you've found out for yourself that it indeed is the best open source backlog tool around and want install it, you get back to these instructions.
+If you're trying out Agilefant for the first time, **we strongly recommend [you get an account from the Cloud](http://agilefant.com/free-trial/)**. It takes about five seconds, and is **completely free** for up to two users. 
+
+Then, when you've found out for yourself that it indeed is the best open source backlog tool around and want install it, you get back to these instructions.
 
 
 ***
