@@ -1,4 +1,4 @@
-© [Software Process Research Group](http://cse.aalto.fi/research/groups/sprg/) / SoberIT / CSE department / Aalto University. See also the full list of [contributors](https://github.com/Agilefant/agilefant/wiki/Contributors)!
+© [Agilefant Ltd](www.agilefant.com)., [Software Process Research Group](http://cse.aalto.fi/research/groups/sprg/) / SoberIT / CSE department / Aalto University. See also the full list of [contributors](https://github.com/Agilefant/agilefant/wiki/Contributors)!
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
