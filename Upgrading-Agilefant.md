@@ -26,4 +26,4 @@ In the release package, the files that tell Agilefant where to look for the data
 
 ### 4. Upgrade the web application
 
-Place the new war package in your Tomcat's webapps directory and start the Tomcat server. Voila, your new Agilefant should be running\!
+Download the latest Agilefant version (download available at: http://sourceforge.net/projects/agilefant/files/latest ). The agilefant.war file is inside the zip file. Place the new war package in your Tomcat's webapps directory and start the Tomcat server. Voila, your new Agilefant should be running\!
