@@ -3,7 +3,8 @@
 Those using versions pre-3.1.1 MUST upgrade first to 3.1.1 (download available at: http://sourceforge.net/projects/agilefant/files/Agilefant3/agilefant-3.1.1.zip ), manually run the upgrade scripts that are appropriate for the 'jump' between the versions, start Agilefant once using version 3.1.1, and only after that update to the latest version
 
 **Alternative solution**
-Send us a copy of your database (zipped sql file) and we can put your data to the Cloud Agilefant, which is always using the latest version. Contact us at support@agilefant.org for this solution.
+
+If you are unable to upgrade your Agilefant version, we offer an alternative solution. Send us a copy of your database (zipped sql file) and we can put your data to the Cloud Agilefant, which is always using the latest version. Contact us at support@agilefant.org on more information about this solution.
 
 ### 1. Back up your database and previous Agilefant installation
 
