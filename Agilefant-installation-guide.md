@@ -67,7 +67,7 @@ Used only in the optional Apache phase. The path to Apache's settings. For examp
   Tomcat Manager
 - You can test that the Agilefant has been set up correctly by clicking on it from Tomcat Manager 
   app list.
-- Test that the 'Fant works at address localhost:8080/[Agilefant instance name] by logging in with admin:secret (Default Tomcat Connector port should be 8080 on Ubuntu. You can see it from [Tomcat path]/conf/server.xml)
+- Test that the 'Fant works at address localhost:8080/[Agilefant instance name] by logging in with **admin** (username) and **secret** (password) (Default Tomcat Connector port should be 8080 on Ubuntu. You can see it from [Tomcat path]/conf/server.xml)
 - If yes, you're set!
 
 ### 4. Optional phase: Configure Apache to allow access to the new Agilefant instance from outside localhost and restart
@@ -90,7 +90,7 @@ Used only in the optional Apache phase. The path to Apache's settings. For examp
 
 \------  clip clip \------
 - Restart Apache (service apache2 reload should be enough on Ubuntu)
-- Test that the 'Fant works at address localhost/[Agilefant instance name] by logging in with admin:secret
+- Test that the 'Fant works at address localhost/[Agilefant instance name] by logging in with **admin:secret**
 
 
 ## Installation guide for Ubuntu
