@@ -138,6 +138,8 @@ source \<PATH_TO_FILE>/exampledb.sql;
 
 (you can get the latest version of the exampledb also from sourceforge: [http://sourceforge.net/projects/agilefant/files/Agilefant3/exampledb.sql/download|http://sourceforge.net/projects/agilefant/files/Agilefant3/exampledb.sql/download]
 
+**N.B.! If you used the exampledb, the username is admin and the password is secret.**
+
 ### Add Jrebel to Eclipse (optional)
 Help >> Install new software
 
@@ -186,6 +188,8 @@ Right click on the "Tomcat v7.0 Server at localhost"
 Click start
 
 When server is started, agilefant will be running at [http://localhost:8080/agilefant](http://localhost:8080/agilefant)
+
+**N.B.! If you used the exampledb, the username is admin and the password is secret.**
 
 ### Publishing your version to git
 ./set-version.sh \<VERSION> (e.g. ./set-version.sh 3.1.0-SNAPSHOT )
