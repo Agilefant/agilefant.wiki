@@ -55,6 +55,10 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 ## Tomcat
 
 - `brew install tomcat`
+- [Installing Tomcat on MacOS with homebrew](http://blog.bolshchikov.net/post/50277857673/installing-tomcat-on-macos-with-homebrew)
+	- `sudo ln -s /usr/local/Cellar/tomcat/8.0.14/libexec /Library/Tomcat`
+	- `sudo chown -R <USERNAME> /Library/Tomcat´
+	- `sudo chmod +x /Library/Tomcat/bin/*.sh`
 - In Eclipse:
 	- *Windows >> Preferences*
 	- *Server >> Runtime Environment*
