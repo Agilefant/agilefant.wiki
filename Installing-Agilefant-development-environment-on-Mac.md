@@ -1,7 +1,7 @@
 Below are example commands on installing these programs for Ubuntu. In this example we will install some of the programs and agilefant to a folder called "projects".
 
 
-## Install Homebrew
+## Install [Homebrew](http://brew.sh/)
 
 - Open Terminal.
 - If you don’t already have Homebrew installed:
