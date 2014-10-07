@@ -82,7 +82,7 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 - Click *next*, click *next* again, agree to terms, click *finish*.
 
 
-#### Add Maven Integration to WTP
+#### Add Maven Integration to [WTP](http://www.eclipse.org/m2e-wtp/)
 
 **FIXME:  ¿¿¿¿ THIS IS PROBABLY NOT NEEDED ANYMORE ????**
 
@@ -119,6 +119,20 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 	- `cd ..`
 	- `mvn clean package`
 	- `mvn -Dmaven.test.skip=true package`
+
+
+
+### Install other required tools 
+
+- Go away from Agilefant project folder.
+- Download [jkorri/swagger-springmvc at custom](https://github.com/jkorri/swagger-springmvc/tree/custom)
+	- Download ZIP
+	- *or*
+	- If you want to use git then clone repository and switch to *custom* branch.
+- `cd swagger-springmvc-custom`
+- Run Maven to install dependencies and move files to right places.
+	- `mvn clean install`
+
 
 
 ### Create database for Agilefant in Mysql
