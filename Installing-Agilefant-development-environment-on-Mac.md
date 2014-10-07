@@ -131,7 +131,7 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 - *Optional:* import example data (if you skip this phase, the database will be initialized first time running Agilefant)
 	- `USE agilefant;`
 	- `source \<PATH_TO_FILE>/exampledb.sql;`
-- (you can get the latest version of the exampledb also from SourceForge: (Agilefant3/exampledb.sql/download][http://sourceforge.net/projects/agilefant/files/Agilefant3/exampledb.sql/download]
+- (you can get the latest version of the exampledb also from SourceForge: (Agilefant3/exampledb.sql/download)[http://sourceforge.net/projects/agilefant/files/Agilefant3/exampledb.sql/download]
 	- **N.B.! If you used the exampledb, the username is admin and the password is secret.**
 
 
