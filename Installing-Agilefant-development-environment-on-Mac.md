@@ -60,7 +60,7 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 	- `sudo chown -R <USERNAME> /Library/Tomcat´
 	- `sudo chmod +x /Library/Tomcat/bin/*.sh`
 - In Eclipse:
-	- *Windows >> Preferences*
+	- *Eclipse >> Preferences*
 	- *Server >> Runtime Environment*
 	- Click *"Add..."*
 	- Under *"Apache"* select *"Tomcat v7.0"*
@@ -96,8 +96,9 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 
 ### Clone Agilefant from github
 
-- `sudo apt-get install git`
-- Go to your projects folder
+- Install git, if not already installed.
+	- `brew install git`
+- Go to your projects folder.
 - `git clone https://github.com/Agilefant/agilefant`
 
 
@@ -107,7 +108,7 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 	- *Maven >> Existing Maven Projects*
 - Browse to the agilefant-folder taken from GitHub
 - Deselect *distribution/pom.xml* (leave */pom.xml* and *webapp/pom.xml* selected)
-- Click finish
+- Click *Finish*
 
 
 ### Install third party programs needed for Agilefant
@@ -130,12 +131,11 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 - *Optional:* import example data (if you skip this phase, the database will be initialized first time running Agilefant)
 	- `USE agilefant;`
 	- `source \<PATH_TO_FILE>/exampledb.sql;`
-- (you can get the latest version of the exampledb also from sourceforge: [http://sourceforge.net/projects/agilefant/files/Agilefant3/exampledb.sql/download|http://sourceforge.net/projects/agilefant/files/Agilefant3/exampledb.sql/download]
+- (you can get the latest version of the exampledb also from SourceForge: (Agilefant3/exampledb.sql/download][http://sourceforge.net/projects/agilefant/files/Agilefant3/exampledb.sql/download]
+	- **N.B.! If you used the exampledb, the username is admin and the password is secret.**
 
-**N.B.! If you used the exampledb, the username is admin and the password is secret.**
 
-
-### Add Jrebel to Eclipse (optional)
+### Add JRebel to Eclipse (optional)
 
 - *Help >> Install new software*
 - Click *"Add..."* to add a new repository. Set location: http://zeroturnaround.com/update-site
@@ -145,10 +145,10 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 	- * JRebel m2eclipse
 - Click *next*, click *next* again, agree to terms, click *finish*.
 - Restart Eclipse,
-	- Jrebel should automatically open *"Jrebel Config Center"* page for you.
-	- You can then choose either to evaluate, purchase, or get free Jrebel license.
+	- JRebel should automatically open *"JRebel Config Center"* page for you.
+	- You can then choose either to evaluate, purchase, or get free JRebel license.
 - Right-click agilefant project-folder
-- *Jrebel >> Add Jrebel nature*
+- *JRebel >> Add JRebel nature*
 
 
 ### Create Tomcat server in Eclipse
