@@ -126,7 +126,9 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 #### Add Maven Integration to [WTP](http://www.eclipse.org/m2e-wtp/)
 
 - *Help >> Install new software*
-	- Click *"Add..."* to add a new repository. Set location: http://download.eclipse.org/m2e-wtp/releases/
+	- Click *"Add..."* to add a new repository.
+		- Set *Name*: m2e-wtp - for Kepler (e4.3) / Luna (e 4.4)
+		- Set *Location*: http://download.eclipse.org/m2e-wtp/releases/luna/
 - Under "Maven Integration for WTP (Incubation)" select:
 	- *m2e-wtp* - Maven Integration for WTP (Incubation)
 - Click next, click next again, agree to terms, click finish.
