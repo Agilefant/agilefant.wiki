@@ -181,12 +181,12 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 	- *Timeouts >> Start in seconds:* 120
 	- *Jrebel Integration >> Enable Jrebel Agent*
 	- *Publishing >> Never publish automatically*
-- Save changes by pressing *Ctrl+s*
+- Save changes by pressing *Cmd+s*
 
 
 ### Starting the server
 - Right click on the *"Tomcat v7.0 Server at localhost"*
-- Click *start*
+- Click *Start*
 - When server is started, agilefant will be running at [http://localhost:8080/agilefant](http://localhost:8080/agilefant)
 
 **N.B.! If you used the exampledb, the username is admin and the password is secret.**
