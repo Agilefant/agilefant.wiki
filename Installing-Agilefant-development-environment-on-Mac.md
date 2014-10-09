@@ -125,8 +125,6 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 
 #### Add Maven Integration to [WTP](http://www.eclipse.org/m2e-wtp/)
 
-**FIXME:  ¿¿¿¿ THIS IS PROBABLY NOT NEEDED ANYMORE ????**
-
 - *Help >> Install new software*
 	- Click *"Add..."* to add a new repository. Set location: http://download.eclipse.org/m2e-wtp/releases/
 - Under "Maven Integration for WTP (Incubation)" select:
