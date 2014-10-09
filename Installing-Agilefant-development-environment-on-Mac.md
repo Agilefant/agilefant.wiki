@@ -54,6 +54,47 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 
 ## Tomcat
 
+### Installing Tomcat 7
+- *Instructions based on: [Installing Tomcat 7.0.x on OS X](http://wolfpaulus.com/jounal/mac/tomcat7/)*
+- Download a binary distribution of the core module: apache-tomcat-7.0.56.tar.gz from the official website of [Apache Tomcat](https://tomcat.apache.org/download-70.cgi). (Binary Distributions / Core section)
+	- Download md5 file similar to the previous file.
+- Open Terminal
+- `cd Downloads`
+- Check that md5 sum matches.
+	- `md5 apache-tomcat-7.0.56.tar.gz`
+	- `cat apache-tomcat-7.0.56.tar.gz.md5`
+- Opening/unarchiving the archive will create a folder structure in your Downloads folder.
+- move the unarchived distribution to /usr/local
+	- `mv apache-tomcat-7.0.56 /usr/local`
+- To make it easy to replace this release with future releases, we are going to create a symbolic link.
+	- That can be used when referring to Tomcat.
+	- To remove old link, that you might have from installing a previous version):
+		- `sudo rm -f /Library/Tomcat`
+	- `sudo ln -s /usr/local/apache-tomcat-7.0.56 /Library/Tomcat-7`
+- Check that link was created.
+	- `ll /Library/Tomcat-7`
+- Change ownership of the /Library/Tomcat folder hierarchy:
+	- `sudo chown -R <your_username> /Library/Tomcat-7`
+- Make all scripts executable:
+	- `sudo chmod +x /Library/Tomcat-7/bin/*.sh`
+- Test that Tomcat can be started and stopped.
+	- `/Library/Tomcat-7/bin/startup.sh`
+	- `/Library/Tomcat-7/bin/shutdown.sh`
+
+- In Eclipse, adjust settings to add Tomcat runtime environment.
+	- *Eclipse >> Preferences*
+		- *Server >> Runtime Environment*
+	- Click *"Add..."*
+		- Under *"Apache"* select *"Tomcat v7.0"*
+	- Click *"Next"*
+	- Click *"Browse..."*
+		- Select the folder where you installed Tomcat.
+			- `/Library/Tomcat-7`
+			- (Could also be: *\<PATHTOPROJECTS>/projects/apache-tomcat-7.0.56*)
+	- Click *"Finish"*
+
+
+### Installing Tomcat 8 (use Tomcat 7 instead)
 - `brew install tomcat`
 - [Installing Tomcat on MacOS with homebrew](http://blog.bolshchikov.net/post/50277857673/installing-tomcat-on-macos-with-homebrew)
 	- `sudo ln -s /usr/local/Cellar/tomcat/8.0.14/libexec /Library/Tomcat`
