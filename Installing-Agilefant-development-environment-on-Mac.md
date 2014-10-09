@@ -162,6 +162,18 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 	- `mvn -Dmaven.test.skip=true package`
 
 
+#### If you have odd problems, check that you are using the right version of JVM.
+
+- [Setting JAVA_HOME on OS X using the java_home tool](http://mbcdev.com/2013/04/09/setting-java_home-on-os-x-using-the-java_home-tool/)
+- Example config to ~/.bashrc (if you use bash) or ~/.zshrc (if you use zsh).
+
+	`# Set path for Java`  
+	`#`  
+	`#	More details:`  
+	`#	http://mbcdev.com/2013/04/09/setting-java_home-on-os-x-using-the-java_home-tool/`  
+	`#`  
+	`export JAVA_HOME=``/usr/libexec/java_home``
+
 
 ### Install other required tools 
 
