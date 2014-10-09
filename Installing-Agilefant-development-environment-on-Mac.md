@@ -104,7 +104,7 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 	- *Eclipse >> Preferences*
 	- *Server >> Runtime Environment*
 	- Click *"Add..."*
-	- Under *"Apache"* select *"Tomcat v7.0"*
+	- Under *"Apache"* select *"Tomcat v8.0"*
 	- Click *"Next"*
 	- Click *"Browse..."*
 	- Select the folder where you installed Tomcat (e.g. *\<PATHTOPROJECTS>/projects/apache-tomcat-7.0.39*)
