@@ -16,7 +16,7 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 
 ----
 
-- Install Java, Mysql, Apache Maven, Tomcat and Eclipse
+- Install Java, MySQL, Apache Maven, Tomcat and Eclipse
 
 ## Java
 
@@ -30,8 +30,12 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 
 - Install MySQL
 	- `brew install mysql`
-- Start MySQL
-	- `mysql.server restart`
+- To have launchd start mysql at login:
+	- `ln -sfv /usr/local/opt/mysql/*.plist ~/Library/LaunchAgents`
+- Then to load mysql now:
+	- `launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mysql.plist`
+- Or, if you don't want/need launchctl, you can just run:
+	- `mysql.server start`
 
 
 ## Apache Maven
@@ -188,11 +192,11 @@ Below are example commands on installing these programs for Ubuntu. In this exam
 
 
 
-### Create database for Agilefant in Mysql
+### Create database for Agilefant in MySQL
 
 - In terminal, run:
 	- `mysql -u root -p`
-- (enter the root password you used when installing mysql)
+- (enter the root password you used when installing MySQL)
 	- `CREATE DATABASE agilefant;`
 	- `GRANT ALL ON agilefant.* to agilefant@localhost IDENTIFIED BY 'agilefant';`
 - *Optional:* import example data (if you skip this phase, the database will be initialized first time running Agilefant)
