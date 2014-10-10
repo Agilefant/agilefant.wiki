@@ -1,5 +1,4 @@
-Below are example commands on installing these programs for Ubuntu. In this example we will install some of the programs and agilefant to a folder called "projects".
-
+Below are step by step instructions of how to install Agilefant development environment on Mac OS X.
 
 ## Install [Homebrew](http://brew.sh/)
 
