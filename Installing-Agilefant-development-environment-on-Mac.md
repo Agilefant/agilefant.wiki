@@ -19,10 +19,10 @@ Below are step by step instructions of how to install Agilefant development envi
 
 ## Java
 
-- Install Java (if not installed)
-	- http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 - Check if Java installed
 	- `java -version`
+- Install Java (if not installed)
+	- http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
 
 ## MySQL
