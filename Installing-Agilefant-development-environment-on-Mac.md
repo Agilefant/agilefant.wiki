@@ -202,7 +202,7 @@ Below are step by step instructions of how to install Agilefant development envi
 	- `USE agilefant;`
 	- `source \<PATH_TO_FILE>/exampledb.sql;`
 - (you can get the latest version of the exampledb also from SourceForge: [Agilefant3/exampledb.sql/download](http://sourceforge.net/projects/agilefant/files/Agilefant3/exampledb.sql/download)
-- ** When logging in, the username is admin and the password is secret.**
+- **When logging in, the username is admin and the password is secret.**
 
 
 ### Add JRebel to Eclipse (optional)
