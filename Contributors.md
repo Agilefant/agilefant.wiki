@@ -74,3 +74,4 @@ Agilefant developers are listed in order of appearance
 * Ville Seppä
 * Javier Bazzocco
 * Santeri Korri
+* Daniel Schildt
