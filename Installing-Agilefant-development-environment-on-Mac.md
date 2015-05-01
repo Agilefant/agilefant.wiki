@@ -138,7 +138,7 @@ Below are step by step instructions of how to install Agilefant development envi
 - *Window >> Preferences >> Maven >> User Interface >> Open XML page in the POM editor by default*
 
 
-### Clone Agilefant from github
+### Clone Agilefant from GitHub
 
 - Install git, if not already installed.
 	- `brew install git`
