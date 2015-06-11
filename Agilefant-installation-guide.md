@@ -1,4 +1,4 @@
-If you're trying out Agilefant for the first time, **we strongly recommend [you get an account from the Cloud](http://agilefant.com/free-trial/)**. It takes about five seconds, and is **completely free** for up to five users.
+If you're trying out Agilefant for the first time, **we strongly recommend [you get an account from the Cloud](http://agilefant.com/free-trial/)**. It takes about five seconds, and is **completely free** for a single user. The Cloud version comes with a 30-day free trial during of which you can evaluate it with no limits.
 
 After you've seen Agilefant in action it's easier to decide whether you still want to go for the open source version, continue using your [premium Cloud account](http://agilefant.com/faq/what-is-the-feature-wise-difference-between-the-open-source-and-the-paid-for-versions/), or get Agilefant Ground. See our [pricing](http://agilefant.com/pricing/) page for details.
 
