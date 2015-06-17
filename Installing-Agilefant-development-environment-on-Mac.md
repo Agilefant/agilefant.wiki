@@ -178,19 +178,6 @@ Below are step by step instructions of how to install Agilefant development envi
 	`export JAVA_HOME=``/usr/libexec/java_home``
 
 
-### Install other required tools 
-
-- Go away from Agilefant project folder.
-- Download [jkorri/swagger-springmvc at custom](https://github.com/jkorri/swagger-springmvc/tree/custom)
-	- Download ZIP
-	- *or*
-	- If you want to use git then clone repository and switch to *custom* branch.
-- `cd swagger-springmvc-custom`
-- Run Maven to install dependencies and move files to right places.
-	- `mvn clean install`
-
-
-
 ### Create database for Agilefant in MySQL
 
 - In terminal, run:
