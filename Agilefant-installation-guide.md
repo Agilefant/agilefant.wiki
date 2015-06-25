@@ -7,12 +7,6 @@ After you've seen Agilefant in action it's easier to decide whether you still wa
 
 ## How to install Agilefant
 
-### 0. Information to those upgrading from very old versions
-
-**IMPORTANT\!** Those upgrading from versions previous to 3.1.1 must install 3.1.1 first, start it once, and only after that upgrade to more recent versions. **Otherwise, database schema migration will fail**. Check the [upgrading instructions](https://github.com/Agilefant/agilefant/wiki/Upgrading-Agilefant) for details.
-
-Database connection settings are from 3.1.1 onwards configured in agilefant.properties; see the [installation guide](https://github.com/Agilefant/agilefant/wiki/Agilefant-installation-guide#generic-installation-guide) for details. If you're having trouble, check out if there's something in [Ubuntu installation guide](https://github.com/Agilefant/agilefant/wiki/Agilefant-installation-guide#installation-guide-for-ubuntu) (based on [ckhoo's addendum to the install guide (on Ubuntu)](http://agilefant.freeforums.org/how-to-install-agilefant-t194.html#p1692)) that helps\!
-
 Check out the [system and browser requirements](https://github.com/Agilefant/agilefant/wiki/System-requirements)\!
 
 Below are the instructions on how to install Agilefant. If you need more details you can check out the [Ubuntu installation guide](https://github.com/Agilefant/agilefant/wiki/Agilefant-installation-guide#installation-guide-for-ubuntu).
