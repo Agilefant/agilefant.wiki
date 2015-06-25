@@ -2,7 +2,7 @@ As Agilefant uses the J2EE web application programming environment, it should be
 
 ### Browser
 
-Agilefant is developed and tested using [Mozilla Firefox](http://www.getfirefox.com/). Chrome so far lacks the 'find text as you type' option - which speeds up Agilefant's use greatly, but is otherwise faster, and known to work well. Opera and Safari work reasonably well. Microsoft Internet Explorer has many serious problems with Agilefant, and we have stopped supporting it years ago.
+Agilefant is developed and tested using Firefox and Chrome. Opera and Safari also work well. Microsoft Internet Explorer has many serious problems with Agilefant, and we have stopped supporting it years ago.
 
 ### Java
 
