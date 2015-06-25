@@ -1,4 +1,4 @@
-[Download](http://sourceforge.net/projects/agilefant/)
+[Download](http://sourceforge.net/projects/agilefant/files/latest/download?source=files)
 
 [License](https://github.com/Agilefant/agilefant/wiki/License)
 
