@@ -19,13 +19,9 @@ In the instructions the following references are used:
 
 The path to Tomcat. For example, /var/lib/tomcat7 on Ubuntu or C:\Program Files\Apache Software Foundation\Tomcat 7.0\ on Windows
 
-[Agilefant instance name]
-
-The name you can choose for your Agilefant instance
-
 [strong unique password]
 
-The password for your Agilefant database. Create one yourself, or on Ubuntu you can create one by running: pwgen -s 16
+The password for your Agilefant database. Create one yourself, or on Ubuntu you can create one by running: pwgen -s 32
 
 [mysql username] and [mysql password]
 
@@ -40,28 +36,26 @@ Used only in the optional Apache phase. The path to Apache's settings. For examp
 - Install Tomcat (Must be at least version 7)
 - Install MySQL
 - Download Agilefant release .zip from https://sourceforge.net/projects/agilefant/files/latest/download
-- Unpack the Agilefant release .zip and rename agilefant.war as [Agilefant instance name].war
+- Unpack agilefant.war from the .zip file
 
 ### 2. Create the database for the Agilefant instance in MySQL
 - Generate & record a [strong unique password] to use for the organization's database
 - Run the following commands in console:
     - mysql -u [mysql username] -p
      - input [mysql password] when asked
-    - create database [Agilefant instance name];
-    - grant all on [Agilefant instance name].* to [Agilefant instance name]@localhost identified by '[strong unique password]';
+    - create database agilefant;
+    - grant all on agilefant.* to agilefant@localhost identified by '[strong unique password]';
     - exit;
 
 ### 3. Configure Agilefant to connect to the created database and deploy the war in Tomcat Manager
-- Edit /WEB-INF/agilefant.conf in the [Agilefant instance name].war package
-    - change username, password and url based on the agilefant name and password created previously:
-      - username = "[Agilefant instance name]"
+- Edit /WEB-INF/agilefant.conf in the agilefant.war package
+    - change password to the password created previously:
       - password = "[strong unique password]"
-      - url = "jdbc:mysql://localhost/[Agilefant instance name]?relaxAutoCommit=true&;autoReconnect=true&;useUnicode=true&;characterEncoding=utf-8&;autoReconnectForPools=true"
-- Deploy [Agilefant instance name].war by either copying it to [Tomcat path]/webapps/ or use
+- Deploy agilefant.war by either copying it to [Tomcat path]/webapps/ or use
   Tomcat Manager
 - You can test that the Agilefant has been set up correctly by clicking on it from Tomcat Manager 
   app list.
-- Test that the Agilefant works at address localhost:8080/[Agilefant instance name] by logging in. 
+- Test that the Agilefant works at address localhost:8080/agilefant by logging in. 
 
   **N.B.! The username is admin and the password is secret.** 
 
@@ -74,11 +68,11 @@ Used only in the optional Apache phase. The path to Apache's settings. For examp
 
 \------  clip clip \------
 
-\<Location /[Agilefant instance name]>
+\<Location /agilefant>
 
-  ProxyPass http://localhost:8080/[Agilefant instance name]
+  ProxyPass http://localhost:8080/agilefant
 
-  ProxyPassReverse http://localhost:8080/[Agilefant instance name]
+  ProxyPassReverse http://localhost:8080/agilefant
 
   Order Allow,Deny
 
@@ -88,7 +82,7 @@ Used only in the optional Apache phase. The path to Apache's settings. For examp
 
 \------  clip clip \------
 - Restart Apache (service apache2 reload should be enough on Ubuntu)
-- Test that the 'Fant works at address localhost/[Agilefant instance name] by logging in with **admin:secret**
+- Test that the 'Fant works at address localhost/agilefant by logging in with **admin:secret**
 
 
 ## Installation guide for Ubuntu
