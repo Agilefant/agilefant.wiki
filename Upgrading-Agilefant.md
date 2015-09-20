@@ -4,7 +4,7 @@ Those using versions pre-3.1.1 MUST upgrade first to 3.1.1 (download available a
 
 **Alternative solution**
 
-If you are unable to upgrade your Agilefant version, we offer an alternative solution. Send us a copy of your database (zipped sql file) and we can put your data to the Cloud Agilefant, which is always using the latest version. Contact us at support@agilefant.org on more information about this solution.
+If you are unable to upgrade your Agilefant version, we offer an alternative solution. Send us a copy of your database (zipped sql file) and we can put your data to the Cloud Agilefant, which is always using the latest version. Contact us at support@agilefant.com on more information about this solution.
 
 ### 1. Back up your database and previous Agilefant installation
 
@@ -26,7 +26,7 @@ If you have skipped any versions, run all the scripts in between. Even if you ha
 
 ### 3. Changing the database configuration to match yours
 
-In the release package, the files that tell Agilefant where to look for the database point to the default location described in the [install guide](https://github.com/Agilefant/agilefant/wiki/Agilefant-installation-guide). If your configuration differs from this, you need to change the database configuration inside the .war package to match your setup. These steps are detailed in the installation guide.
+In the release package, the files that tell Agilefant where to look for the database point to the default location described in the [installation guide](https://github.com/Agilefant/agilefant/wiki/Agilefant-installation-guide). If your configuration differs from this, you need to change the database configuration inside the .war package to match your setup. These steps are detailed in the installation guide.
 
 ### 4. Upgrade the web application
 
