@@ -1,6 +1,6 @@
-*Need help* with Agilefant? Check out the [user guide](http://agilefant.freeforums.org/agilefant-s-user-guide-read-this-first-t88.html) and the [install guide](https://github.com/Agilefant/agilefant/wiki/Agilefant-installation-guide)!
+*Need help* with Agilefant? Check out the [user guide](http://agilefant.freeforums.org/agilefant-s-user-guide-read-this-first-t88.html) and the [installation guide](https://github.com/Agilefant/agilefant/wiki/Agilefant-installation-guide)!
 
-For the open source users, the best way to get help is to take our [open source support] (http://agilefant.com/pricing/open-source-version-support/?utm_source_=github&utm_campaign=wiki_support).
+For the open source users, the best way to get help is to take our [open source support] (http://www.agilefant.com/support-packages/?utm_source_=github&utm_campaign=wiki_support).
 
 You can also check out our [forums](http://agilefant.freeforums.org/). The forum has dedicated areas for [News & announcements](http://agilefant.freeforums.org/news-and-announcements-f7.html), the [User guide](http://agilefant.freeforums.org/user-guide-f4.html), [Bugs & known issues](http://agilefant.freeforums.org/bugs-known-issues-f9.html), [Roadmap & upcoming features](http://agilefant.freeforums.org/roadmap-upcoming-features-f8.html), [Feature ideas & requests](http://agilefant.freeforums.org/feature-ideas-requests-f3.html) and [Tech & development support](http://agilefant.freeforums.org/tech-development-support-f5.html). These are checked on a regular basis.
 
